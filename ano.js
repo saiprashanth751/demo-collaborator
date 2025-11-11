@@ -117,4 +117,9 @@ srchBtn.addEventListener("click", () => {
 	getAirQuality(parseFloat(latInp.value).toFixed(4), parseFloat(lonInp.value).toFixed(4))
 })
 
+//adding dummy code for testing
+srchBtn.addEventListener("click", () => {
+	getAirQuality(parseFloat(latInp.value).toFixed(4), parseFloat(lonInp.value).toFixed(4))
+})
+
 getUserLocation()
