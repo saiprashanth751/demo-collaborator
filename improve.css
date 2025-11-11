@@ -1,0 +1,32 @@
+.room {
+    color:white;
+    display: inline-block;
+    margin: 70px;
+    border:1px solid white;
+    border-radius: 5px;
+    text-align: center;
+}
+.room img{
+    width:600px;
+    height:400px;
+}
+.green{
+    color:rgb(7, 232, 131);
+    font-size: 25px;
+}
+.lightg{
+    color:rgb(107, 204, 86);
+    font-size: 25px;
+}  
+.yellow{
+    color:yellow;
+    font-size: 25px;
+} 
+.orange{
+    color:orange;
+    font-size: 25px;
+} 
+.red{
+    color:red;
+    font-size: 25px;
+} 
